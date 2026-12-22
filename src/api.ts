@@ -2885,6 +2885,10 @@ export class CoreV1SqlSrvUsersEndpointDataResource {
     * Specifies the port number to attempt to connect to the MSSQL server.
     */
     'port'?: number;
+    /**
+    * Specify whether the server certificate should be trusted.
+    */
+    'trustServerCertificate'?: boolean;
 
     static discriminator: string | undefined = undefined;
 
@@ -2913,6 +2917,11 @@ export class CoreV1SqlSrvUsersEndpointDataResource {
             "name": "port",
             "baseName": "port",
             "type": "number"
+        },
+        {
+            "name": "trustServerCertificate",
+            "baseName": "trustServerCertificate",
+            "type": "boolean"
         }    ];
 
     static getAttributeTypeMap() {
